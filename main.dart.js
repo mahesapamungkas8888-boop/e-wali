@@ -61867,48 +61867,48 @@ l=p==null?null:p.a
 if((l==null?"draf":l)!=="draf")++r}s=A.b([k.a1k("Anak yang Anda nilai: "+p,""+r+" sudah diserahkan ke wali asrama",B.iM),k.a4M(),k.a4N()],t.n)
 for(p=a.length,q=0;q<a.length;a.length===p||(0,A.p)(a),++q)s.push(k.Y9(a[q],b,!1))
 return s},
-aoD(a,b){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=A.b([],t.Y)
-for(s=a.length,r=0;r<a.length;a.length===s||(0,A.p)(a),++r){q=a[r]
-p=h.a.c
-o=h.d
-if(o===$){n=new A.b0(Date.now(),0,!1)
-o=h.d=B.n.V(""+n.gd5()+"-"+B.n.bF(B.q.j(n.gdg()),2,"0")+"-"+B.n.bF(B.q.j(n.gdP()),2,"0"),0,7)}p=p.x7(o,q.c)
-p=p==null?g:p.a
-if(p==null)p="draf"
-n=h.a.c
-m=n.y
-if(m==="kepala sekolah"){if(!n.z)n=m==="wali asrama"&&!n.Q
+aoD(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e=A.b([],t.Y)
+for(s=a.length,r=t.N,q=0;q<a.length;a.length===s||(0,A.p)(a),++q){p=a[q]
+o=A.aH(r)
+n=g.a.c
+if(!n.z)n=n.y==="wali asrama"&&!n.Q
 else n=!0
-n=!n}else n=!1
-if(p===(n?"diteruskan":"diserahkan"))f.push(q)}l=h.e?f:a
-k=A.x(t.N,t.q6)
-for(s=l.length,r=0;r<l.length;l.length===s||(0,A.p)(l),++r){q=l[r]
-J.e3(k.bp(0,q.a,new A.aOG()),q)}s=k.$ti.i("ba<1>")
-j=A.a3(new A.ba(k,s),s.i("y.E"))
-B.l.bI(j,new A.aOH(h))
-s=h.a.c
-p=s.y
-if(p==="kepala sekolah"){if(!s.z)s=p==="wali asrama"&&!s.Q
+if(n)o.B(0,"diserahkan")
+if(g.a.c.y==="kepala sekolah")o.B(0,"diteruskan")
+n=g.a.c
+m=g.d
+if(m===$){l=new A.b0(Date.now(),0,!1)
+m=g.d=B.n.V(""+l.gd5()+"-"+B.n.bF(B.q.j(l.gdg()),2,"0")+"-"+B.n.bF(B.q.j(l.gdP()),2,"0"),0,7)}n=n.x7(m,p.c)
+n=n==null?f:n.a
+if(o.n(0,n==null?"draf":n))e.push(p)}k=g.e?e:a
+j=A.x(r,t.q6)
+for(s=k.length,q=0;q<k.length;k.length===s||(0,A.p)(k),++q){p=k[q]
+J.e3(j.bp(0,p.a,new A.aOG()),p)}s=j.$ti.i("ba<1>")
+i=A.a3(new A.ba(j,s),s.i("y.E"))
+B.l.bI(i,new A.aOH(g))
+s=g.a.c
+r=s.y
+if(r==="kepala sekolah"){if(!s.z)s=r==="wali asrama"&&!s.Q
 else s=!0
 s=!s}else s=!1
-f=f.length
-p=""+f
-p=h.a1k(s?"Menunggu persetujuan: "+p:"Laporan wali asuh menunggu: "+p,"Hijau = penilaian wali asuh \xb7 Biru = penilaian wali asrama",B.pm)
-f=A.w("Menunggu ("+f+")",g,g,g,g,g,g,g,g)
-n=h.e
-m=t.n
-n=A.b([p,A.lo(A.b([A.jj(f,new A.aOI(h),n),A.jj(A.w("Semua anak ("+a.length+")",g,g,g,g,g,g,g,g),new A.aOJ(h),!n)],m),0,8),h.a4M(),h.a4N()],m)
-if(l.length===0)n.push(new A.ai(B.le,A.w('Tidak ada yang menunggu. Pilih "Semua anak" untuk melihat atau menilai.',g,g,g,g,B.Y,g,g,g),g))
-for(f=j.length,r=0;r<j.length;j.length===f||(0,A.p)(j),++r){i=j[r]
-s=i.length===0?"(belum ada)":h.a.c.dS(i)
-p=k.h(0,i)
-p.toString
-p=A.b([new A.ai(B.Wo,A.w("Wali asuh: "+s+" \xb7 "+J.c5(p)+" anak",g,g,g,g,B.aY1,g,g,g),g)],m)
-s=k.h(0,i)
+e=e.length
+r=""+e
+r=g.a1k(s?"Menunggu persetujuan: "+r:"Laporan wali asuh menunggu: "+r,"Hijau = penilaian wali asuh \xb7 Biru = penilaian wali asrama",B.pm)
+e=A.w("Menunggu ("+e+")",f,f,f,f,f,f,f,f)
+o=g.e
+n=t.n
+o=A.b([r,A.lo(A.b([A.jj(e,new A.aOI(g),o),A.jj(A.w("Semua anak ("+a.length+")",f,f,f,f,f,f,f,f),new A.aOJ(g),!o)],n),0,8),g.a4M(),g.a4N()],n)
+if(k.length===0)o.push(new A.ai(B.le,A.w('Tidak ada yang menunggu. Pilih "Semua anak" untuk melihat atau menilai.',f,f,f,f,B.Y,f,f,f),f))
+for(e=i.length,q=0;q<i.length;i.length===e||(0,A.p)(i),++q){h=i[q]
+s=h.length===0?"(belum ada)":g.a.c.dS(h)
+r=j.h(0,h)
+r.toString
+r=A.b([new A.ai(B.Wo,A.w("Wali asuh: "+s+" \xb7 "+J.c5(r)+" anak",f,f,f,f,B.aY1,f,f,f),f)],n)
+s=j.h(0,h)
 s.toString
 s=J.aY(s)
-while(s.t())p.push(h.Y9(s.gM(s),b,!0))
-B.l.K(n,p)}return n},
+while(s.t())r.push(g.Y9(s.gM(s),b,!0))
+B.l.K(o,r)}return o},
 a1k(a,b,c){var s=null,r=A.dH(12)
 return A.cG(s,A.aO(A.b([A.w(a,s,s,s,s,B.aXb,s,s,s),A.w(b,s,s,s,s,B.Y,s,s,s)],t.n),B.a3,B.D,B.H,0,B.R),B.V,s,s,new A.cp(B.L,s,new A.dW(B.a_,B.a_,B.a_,new A.b2(c,5,B.a2,-1)),r,s,s,B.aL),s,s,B.VC,B.wW,s,s,s)},
 Y9(a,b,c){var s,r,q,p,o,n,m,l=this,k=null,j=a.c,i=l.a.c.x7(l.gnO(),j),h=l.a.c.x8(l.gnO(),j,"asrama")
