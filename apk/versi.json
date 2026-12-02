@@ -1,1 +1,1 @@
-{"kode": 3, "nama": "1.1.0", "catatan": "Rilis pertama e-Wali untuk Android. Data tersambung ke server bersama situs web.", "wajib_minimal": 0}
+{"kode": 4, "nama": "1.2.0", "catatan": "Penilaian Keasramaan baru: 56 detail indikator sesuai template rapor, skala 1-5, skor 0-100, wali asuh lapor ke wali asrama, ekspor Excel format template.", "wajib_minimal": 0}
